@@ -12,7 +12,7 @@
 - **子代理完整能力**：`tool-subagent`（`subagent`）、`tool-subagent-fork`（`subagent_fork`）、`tool-subagent-control`
 - **Skills 与 Plan 模式**：`skill-filesystem`、`tool-skill`（排除 `official-plugins` 与 `personalized-pages`）、精简版 `plan-mode`
 - **无提示词噪音的实用工具**：`tool-document`（读 PDF/Office）、`present`（Web UI 展示）、`tool-cordis`、`tool-plugin-manager`
-- **更早的上下文瘦身**：`compaction-basic`（`thresholdRatio: 0.25`）+ `tool-result-pruner`（`thresholdChars: 6144`，头 `3072` / 尾 `1024`）
+- **更早的上下文瘦身**：`compaction-basic`（`thresholdRatio: 0.55`）+ `tool-result-pruner`（`thresholdChars: 8192`，头 `4096` / 尾 `1024`）
 
 ### 移除的拖慢项（相比内置 `ptc`）
 - `progress-updates`：向 `systemPrompt` 注入周期性汇报指令，易打断执行并拉长输出
