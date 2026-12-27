@@ -4,9 +4,9 @@
 
 ## 保留与裁剪
 
-- **保留**：`tool-registry-ptc` (`run_code`)、`bash/pwsh`、`fs`、`fs-search`、`jobs`、`web`、`ask-user`、`plan-mode`、`skill`（排除 `official-plugins` / `personalized-pages`）、`subagent` + `subagent_fork`、`document`、`present`、`cordis`、`plugin-manager`。
+- **保留**：`tool-registry-ptc` (`run_code`)、`bash/pwsh`、`fs`、`fs-search`、`jobs`、`web`、`ask-user`、`plan-mode`、`skill`（排除 `official-plugins` / `personalized-pages`）、`subagent` + `subagent_fork`、`command-goal` + `tool-goal`（仅响应用户显式 `/goal`，禁止模型自行推断创建）、`document`、`present`、`cordis`、`plugin-manager`。
 - **上下文策略**：`compaction-basic` (`thresholdRatio: 0.55`) + `tool-result-pruner` (`8192 / 4096 / 1024`)。
-- **移除**：`progress-updates`、`tool-goal` / `command-goal`、`tool-schedule`、`tool-todo`（需要时可随时切回内置 `ptc`）。
+- **移除**：`progress-updates`、`tool-schedule`、`tool-todo`（需要时可随时切回内置 `ptc`）。
 
 ## 实测对比
 

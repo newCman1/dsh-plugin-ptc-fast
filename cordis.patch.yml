@@ -20,7 +20,7 @@
           - id: persona
             name: "@deepseek-ai/dsh-persona"
             config:
-              prefix: You are a coding agent powered by the {{model}} model.
+              prefix: "You are a coding agent powered by the {{model}} model. Never call create_goal automatically; only create or manage a goal when the user explicitly invokes /goal or explicitly requests a persistent multi-round goal."
           - id: agent-instructions
             name: "@deepseek-ai/dsh-agent-instructions"
             config:
@@ -47,6 +47,10 @@
             name: "@deepseek-ai/dsh-tool-skill"
             config:
               excludedSkills: [official-plugins, personalized-pages]
+          - id: command-goal
+            name: "@deepseek-ai/dsh-command-goal"
+          - id: tool-goal
+            name: "@deepseek-ai/dsh-tool-goal"
           - id: planning
             name: cordis:group
             group: true
